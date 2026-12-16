@@ -31,4 +31,4 @@ It includes solutions, test cases, approaches and time and space complexity anal
 
 ## Platform
 
-[My LeetCode Profile](https://leetcode.com/pruthviraj-7maker/)
+[My LeetCode Profile](https://leetcode.com/Pruthvi_raj187/)
